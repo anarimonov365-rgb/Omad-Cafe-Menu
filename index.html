@@ -7,7 +7,8 @@
   <meta name="color-scheme" content="dark only">
   <meta name="supported-color-schemes" content="dark">
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
+  <meta name="viewport"
+    content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
   <title>OMAD KAFE — Onlayn menyu</title>
   <link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gv4SUNDX1BST0ZJTEUAAQEAAAvoAAAAAAIAAABtbnRyUkdCIFhZW
 iAH2QADABsAFQAkAB9hY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAA9tYAAQAAAADTLQAAAAAp+D3er/JVrnhC+uTKgzkNAAAAAAAAAAAAAAAA
@@ -336,12 +337,10 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
     @keyframes bulb {
       0% {
         opacity: 0.35;
-        filter: drop-shadow(0 0 1px currentColor);
       }
 
       100% {
         opacity: 1;
-        filter: drop-shadow(0 0 5px currentColor);
       }
     }
 
@@ -1164,6 +1163,8 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
       padding: 22px 4px;
       border-bottom: 1px solid var(--hairline);
       cursor: pointer;
+      content-visibility: auto;
+      contain-intrinsic-size: 78px;
     }
 
     .menu-item:first-child {
@@ -1695,6 +1696,14 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
 
       .menu-item {
         flex-wrap: wrap;
+      }
+
+      .top-garland,
+      .tree,
+      .xmas-deco svg,
+      .snow-mound,
+      .logo-photo-ornament {
+        filter: none !important;
       }
 
       .menu-item:has(.mi-thumb) .mi-name-wrap {
@@ -2801,28 +2810,35 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
     <div class="socials">
       <a href="tel:+998773146000" aria-label="Telefon" title="Telefon: +998773146000">
         <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
+          <path
+            d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
         </svg>
       </a>
-      <a href="https://www.instagram.com/omad._kafe_taomlari/?__pwa=1#" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+      <a href="https://www.instagram.com/omad._kafe_taomlari/?__pwa=1#" target="_blank" rel="noopener noreferrer"
+        aria-label="Instagram" title="Instagram">
         <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zm9.5 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" />
+          <path
+            d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zm9.5 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" />
         </svg>
       </a>
-      <a href="https://t.me/+998773146060" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram: +998 77 314 60 60">
+      <a href="https://t.me/+998773146060" target="_blank" rel="noopener noreferrer" aria-label="Telegram"
+        title="Telegram: +998 77 314 60 60">
         <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M21.9 4.6c.3-.9-.5-1.7-1.4-1.3L2.6 10.2c-.9.4-.9 1.7.1 2l4.5 1.5 1.7 5.3c.3.8 1.3 1 1.9.4l2.5-2.5 4.9 3.6c.7.5 1.8.1 2-.8l2.7-15.1zM8.5 13.1l9.2-5.7-7.1 6.7-.3 3.2-1.8-4.2z" />
+          <path
+            d="M21.9 4.6c.3-.9-.5-1.7-1.4-1.3L2.6 10.2c-.9.4-.9 1.7.1 2l4.5 1.5 1.7 5.3c.3.8 1.3 1 1.9.4l2.5-2.5 4.9 3.6c.7.5 1.8.1 2-.8l2.7-15.1zM8.5 13.1l9.2-5.7-7.1 6.7-.3 3.2-1.8-4.2z" />
         </svg>
       </a>
-      <a href="https://www.youtube.com/@omadcafetaomlari" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+      <a href="https://www.youtube.com/@omadcafetaomlari" target="_blank" rel="noopener noreferrer" aria-label="YouTube"
+        title="YouTube">
         <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" />
+          <path
+            d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" />
         </svg>
       </a>
     </div>
     <p class="copyright">&copy; 2026 OMAD KAFE. Barcha huquqlar himoyalangan.</p>
     <p class="founder">sayt asoschisi : Narimonov Asadbek </p>
-     <p class="founder">Bu sayt Asadbek Narimonov tomonidan 29/10/2026 yil yaratilgan  </p>
+    <p class="founder">Bu sayt Asadbek Narimonov tomonidan 29/10/2026 yil yaratilgan </p>
   </footer>
 
   <div class="snow-scene" id="snowScene" aria-hidden="true">
@@ -2853,8 +2869,15 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
       const navBack = document.getElementById('navBack');
       const navList = document.getElementById('navList');
 
-      function setNavOpen(open) {
+      function setNavOpen(open, fromPop) {
         if (!navPanel || !navToggle) return;
+        const wasOpen = navPanel.classList.contains('open');
+        if (open && !wasOpen) {
+          history.pushState({ omadModal: 'nav' }, '');
+        } else if (!open && wasOpen && !fromPop && history.state && history.state.omadModal === 'nav') {
+          history.back();
+          return;
+        }
         navPanel.classList.toggle('open', open);
         navToggle.setAttribute('aria-expanded', String(open));
       }
@@ -2862,7 +2885,7 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
       if (navBack) navBack.addEventListener('click', () => setNavOpen(false));
       if (navList) {
         navList.querySelectorAll('a').forEach(a => {
-          a.addEventListener('click', () => setNavOpen(false));
+          a.addEventListener('click', () => setNavOpen(false, true));
         });
       }
 
@@ -2960,11 +2983,19 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
       const lightboxImg = document.getElementById('imgLightboxImg');
       const lightboxClose = document.getElementById('imgLightboxClose');
 
-      function closeLightbox() {
+      function hideLightboxUI() {
         if (!lightbox) return;
         lightbox.classList.remove('open');
         lightbox.setAttribute('aria-hidden', 'true');
         if (lightboxImg) lightboxImg.src = '';
+      }
+      function closeLightbox() {
+        if (!lightbox || !lightbox.classList.contains('open')) return;
+        if (history.state && history.state.omadModal === 'lightbox') {
+          history.back();
+        } else {
+          hideLightboxUI();
+        }
       }
       document.querySelectorAll('.mi-thumb img').forEach(img => {
         const box = img.closest('.mi-thumb');
@@ -2976,6 +3007,9 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
         img.addEventListener('click', () => {
           if (box && box.classList.contains('mi-thumb-placeholder')) return;
           if (!lightbox || !lightboxImg) return;
+          if (!lightbox.classList.contains('open')) {
+            history.pushState({ omadModal: 'lightbox' }, '');
+          }
           lightboxImg.src = img.src;
           lightboxImg.alt = img.alt || 'Taom rasmi';
           lightbox.classList.add('open');
@@ -2988,6 +3022,13 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
           if (e.target === lightbox) closeLightbox();
         });
       }
+      window.addEventListener('popstate', () => {
+        if (lightbox && lightbox.classList.contains('open')) {
+          hideLightboxUI();
+        } else if (navPanel && navPanel.classList.contains('open')) {
+          setNavOpen(false, true);
+        }
+      });
       document.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') closeLightbox();
       });
@@ -3159,7 +3200,7 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
         let H = window.innerHeight;
 
         function fit() {
-          const dpr = Math.min(window.devicePixelRatio || 1, 2);
+          const dpr = window.innerWidth < 700 ? 1 : Math.min(window.devicePixelRatio || 1, 2);
           W = window.innerWidth;
           H = window.innerHeight;
           snowCanvas.width = W * dpr;
@@ -3186,7 +3227,7 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
           c.restore();
         }
 
-        const MAXF = window.innerWidth < 700 ? 75 : 145;
+        const MAXF = window.innerWidth < 700 ? 36 : 95;
         const spawn = (init) => ({
           x: Math.random() * W,
           y: init ? Math.random() * H : -10,
@@ -3202,11 +3243,15 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
         const flakes = Array.from({ length: MAXF }, () => spawn(true));
 
         (function frame() {
+          if (document.hidden) {
+            requestAnimationFrame(frame);
+            return;
+          }
           ctx.clearRect(0, 0, W, H);
           const gt = mound.getBoundingClientRect().top;
-          ctx.fillStyle = 'rgba(255,255,255,0.95)';
-          ctx.strokeStyle = 'rgba(135,180,225,0.6)';
-          ctx.lineWidth = 0.8;
+          ctx.fillStyle = 'rgba(255,255,255,0.92)';
+          ctx.strokeStyle = 'rgba(135,180,225,0.5)';
+          ctx.lineWidth = 0.7;
 
           for (let i = 0; i < flakes.length; i++) {
             const f = flakes[i];
@@ -3221,7 +3266,6 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
               ctx.beginPath();
               ctx.arc(f.x, f.y, f.r, 0, 6.283);
               ctx.fill();
-              ctx.stroke();
             }
 
             if (gt < H && f.y >= gt - 2) {
