@@ -3,9 +3,11 @@
 
 <head>
   <link rel="manifest" href="/manifest.json">
-  <meta name="theme-color" content="#000000">
+  <meta name="theme-color" content="#0b0b0a">
+  <meta name="color-scheme" content="dark only">
+  <meta name="supported-color-schemes" content="dark">
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no">
   <title>OMAD KAFE — Onlayn menyu</title>
   <link rel="icon" type="image/jpeg" href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gv4SUNDX1BST0ZJTEUAAQEAAAvoAAAAAAIAAABtbnRyUkdCIFhZW
 iAH2QADABsAFQAkAB9hY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAA9tYAAQAAAADTLQAAAAAp+D3er/JVrnhC+uTKgzkNAAAAAAAAAAAAAAAA
@@ -91,6 +93,7 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
     rel="stylesheet">
   <style>
     :root {
+      color-scheme: only dark;
       --black: #0b0b0a;
       --black-2: #141311;
       --card: #17150fee;
@@ -169,6 +172,8 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
 
     html {
       scroll-behavior: smooth;
+      touch-action: pan-x pan-y;
+      -webkit-text-size-adjust: 100%;
     }
 
     body {
@@ -2774,7 +2779,7 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
           <circle cx="12" cy="9.5" r="2.5" />
         </svg>
         <h3>Manzil</h3>
-        <p>Shovot tumani Gurlan Shovot chegarasi <br> Komiljon ota mahallasi   </p>
+        <p>Shovot tumani Gurlan Shovot chegarasi <br> Komiljon ota mahallasi </p>
       </div>
       <div class="info-card">
         <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5">
@@ -2782,7 +2787,7 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
           <path d="M12 7v5l3 2" />
         </svg>
         <h3>Ish vaqti</h3>
-        <p>Har kuni: 11:00 — 23:00</p>
+        <p>Har kuni: 11:00 dan 23:00 gacha ishlaymiz <br> sizni kutib qolamiz 🫡 </p>
       </div>
       <div class="info-card">
         <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold)" stroke-width="1.5">
@@ -2790,11 +2795,34 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
             d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z" />
         </svg>
         <h3>Aloqa</h3>
-        <p>Buyurtma va bron uchun</p>
+        <p>+998 77 740 03 28</p>
       </div>
     </div>
+    <div class="socials">
+      <a href="tel:+998773146000" aria-label="Telefon" title="Telefon: +998773146000">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
+        </svg>
+      </a>
+      <a href="https://www.instagram.com/omad._kafe_taomlari/?__pwa=1#" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zm9.5 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" />
+        </svg>
+      </a>
+      <a href="https://t.me/+998773146060" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram: +998 77 314 60 60">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21.9 4.6c.3-.9-.5-1.7-1.4-1.3L2.6 10.2c-.9.4-.9 1.7.1 2l4.5 1.5 1.7 5.3c.3.8 1.3 1 1.9.4l2.5-2.5 4.9 3.6c.7.5 1.8.1 2-.8l2.7-15.1zM8.5 13.1l9.2-5.7-7.1 6.7-.3 3.2-1.8-4.2z" />
+        </svg>
+      </a>
+      <a href="https://www.youtube.com/@omadcafetaomlari" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" />
+        </svg>
+      </a>
+    </div>
     <p class="copyright">&copy; 2026 OMAD KAFE. Barcha huquqlar himoyalangan.</p>
-    <p class="founder">Onlayn menyu</p>
+    <p class="founder">sayt asoschisi : Narimonov Asadbek </p>
+     <p class="founder">Bu sayt Asadbek Narimonov tomonidan 29/10/2026 yil yaratilgan  </p>
   </footer>
 
   <div class="snow-scene" id="snowScene" aria-hidden="true">
@@ -2808,9 +2836,16 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
 
   <script>
     window.addEventListener('DOMContentLoaded', () => {
-      /* ---------- Faqat qorong'i mavzu ---------- */
+      /* ---------- Faqat qorong'i mavzu va zoom taqiqi ---------- */
       document.body.classList.remove('light-theme');
       localStorage.removeItem('omad_theme');
+      document.addEventListener('gesturestart', e => e.preventDefault(), { passive: false });
+      document.addEventListener('touchmove', e => {
+        if (e.touches && e.touches.length > 1) e.preventDefault();
+      }, { passive: false });
+      document.addEventListener('wheel', e => {
+        if (e.ctrlKey) e.preventDefault();
+      }, { passive: false });
 
       /* ---------- Mobil navigatsiya ---------- */
       const navToggle = document.getElementById('navToggle');
