@@ -1373,6 +1373,7 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
     .mi-thumb {
       width: 56px;
       height: 56px;
+      aspect-ratio: 1 / 1;
       border-radius: 10px;
       overflow: hidden;
       flex-shrink: 0;
@@ -1385,6 +1386,7 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center;
       display: block;
     }
 
@@ -2117,6 +2119,23 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
         backdrop-filter: blur(12px);
       }
     }
+
+    /* Barcha menyu rasmlari bir xil kvadrat o'lchamda bo'ladi */
+    .mi-thumb {
+      width: 64px !important;
+      height: 64px !important;
+      min-width: 64px !important;
+      min-height: 64px !important;
+      aspect-ratio: 1 / 1 !important;
+      flex: 0 0 64px !important;
+    }
+
+    .mi-thumb img {
+      width: 100% !important;
+      height: 100% !important;
+      object-fit: cover !important;
+      object-position: center !important;
+    }
   </style>
 </head>
 
@@ -2210,6 +2229,20 @@ sKo5Ecx9MEA6omT3PqjiChgBqmKJJi34q8loqVGx+YWEsGNQo2TiIK8THsdkPJZ13GyfsVl0V2R7EJyj
         <div class="sub-group active" data-sub="quyuq">
           <div class="sub-head" style="margin-top:0;">
             <h3>Quyuq ovqatlar</h3>
+          </div>
+
+          <div class="menu-item">
+            <div class="mi-thumb"><img src="qorin tuyoq.webp" alt="Qorin tuyoq taomi rasmi" loading="lazy"></div>
+            <div class="mi-name-wrap">
+              <span class="mi-name">Qorin tuyoq</span>
+            </div>
+            <span class="mi-leader"></span>
+            <div class="mi-price-actions">
+              <span class="mi-price" data-price-per-kg="65000">65.000 so'm</span>
+              <button class="mi-kg-calc mi-kg-fixed" type="button" disabled aria-disabled="true">1.0 kg</button>
+              <button class="mi-kg-calc mi-kg-fixed" type="button" disabled aria-disabled="true"
+                data-price-per-half-kg="45000">0.5 kg</button>
+            </div>
           </div>
 
           <div class="menu-item">
