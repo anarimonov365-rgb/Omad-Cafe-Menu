@@ -163,9 +163,7 @@
       width: 100%;
       height: 100%;
       pointer-events: none;
-      z-index: 90;
-      forced-color-adjust: none;
-      -webkit-print-color-adjust: exact;
+      z-index: 90
     }
 
     .brand {
@@ -270,8 +268,6 @@
       height: var(--snow-h);
       background: linear-gradient(#fff, #d9e8f6);
       z-index: 2;
-      forced-color-adjust: none;
-      -webkit-print-color-adjust: exact;
       filter: drop-shadow(0 -2px 3px rgba(100, 140, 190, .25))
     }
 
@@ -322,8 +318,6 @@
       z-index: 4;
       transform: translateX(-50%);
       background: radial-gradient(circle at 35% 30%, #fff, #e8f2fb 60%, #c5dbef);
-      forced-color-adjust: none;
-      -webkit-print-color-adjust: exact;
       box-shadow: inset -3px -4px 6px rgba(110, 150, 200, .35), 0 1px 2px rgba(0, 0, 0, .2)
     }
 
@@ -343,22 +337,8 @@
       height: 90px;
       margin-left: -25px;
       z-index: 4;
-      forced-color-adjust: none;
-      -webkit-print-color-adjust: exact;
       transform-origin: 50% 100%;
       animation: pop .5s cubic-bezier(.3, 1.6, .5, 1) both
-    }
-
-    @media (forced-colors: active) {
-      .snow-canvas,
-      .snow-scene,
-      .snow-mound,
-      .sball,
-      .sm-deco,
-      .kid {
-        forced-color-adjust: none;
-        -webkit-print-color-adjust: exact;
-      }
     }
 
     @keyframes pop {
@@ -1790,48 +1770,9 @@
 
     /* ================= RASMDAGIDEK HERO (Santa shlyapa + sharlar) ================= */
     header {
-      position: fixed !important;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 300;
-      padding: max(22px, env(safe-area-inset-top)) 6vw 12px;
+      padding: 22px 6vw;
       background: none;
       backdrop-filter: none;
-      transform: translateZ(0);
-      -webkit-transform: translateZ(0);
-      pointer-events: none;
-    }
-
-    header .brand,
-    header nav {
-      pointer-events: auto;
-    }
-
-    @media (max-width: 900px) {
-      header {
-        align-items: flex-start;
-      }
-
-      header .brand,
-      header nav,
-      header .header-actions,
-      header .nav-toggle {
-        position: relative;
-        z-index: 301;
-      }
-
-      header nav {
-        margin-left: auto;
-      }
-
-      header .brand-logo-wrap {
-        margin-top: 0;
-      }
-
-      header .nav-toggle {
-        margin-top: 9px;
-      }
     }
 
     .brand-title {
@@ -1903,25 +1844,6 @@
       height: auto;
       display: block;
       pointer-events: none;
-      border-radius: 0;
-      box-shadow: none;
-      object-fit: contain;
-    }
-
-    .brand-logo-wrap .small-logo-hat {
-      left: 24%;
-      top: -38%;
-      width: 78%;
-      z-index: 12;
-      transform: rotate(-8deg);
-      transform-origin: 45% 100%;
-      filter: drop-shadow(0 3px 4px rgba(0, 0, 0, .55));
-    }
-
-    .brand-logo-wrap .small-logo-hat img {
-      width: 100%;
-      height: auto;
-      display: block;
       border-radius: 0;
       box-shadow: none;
       object-fit: contain;
@@ -3024,82 +2946,82 @@
         <p class="cat-desc">Shirin va mazali desertlar</p>
 
         <div class="menu-item">
-          <div class="mi-thumb"><img src="korolevskiy guzli.webp" alt="Korolevskiy rulet deserti rasmi" loading="lazy"></div>
+          <div class="mi-thumb"><img src="img/korolevskiy guzli.webp" alt="Korolevskiy rulet deserti rasmi" loading="lazy"></div>
           <div class="mi-name-wrap"><span class="mi-name">Korolevskiy rulet</span></div>
           <span class="mi-leader"></span>
-          <span class="mi-price">40.000 so'm</span>
+          <span class="mi-price">—</span>
         </div>
         <div class="menu-item">
-          <div class="mi-thumb"><img src="general.webp" alt="General deserti rasmi" loading="lazy"></div>
+          <div class="mi-thumb"><img src="img/general.webp" alt="General deserti rasmi" loading="lazy"></div>
           <div class="mi-name-wrap"><span class="mi-name">General</span></div>
           <span class="mi-leader"></span>
-          <span class="mi-price">35.000 so'm</span>
+          <span class="mi-price">—</span>
         </div>
         <div class="menu-item">
-          <div class="mi-thumb"><img src="Tvorojnik.webp" alt="Tvorognyk deserti rasmi" loading="lazy"></div>
-          <div class="mi-name-wrap"><span class="mi-name">Tvorojnik</span></div>
+          <div class="mi-thumb"><img src="img/Tvorojnik.webp" alt="Tvorognyk deserti rasmi" loading="lazy"></div>
+          <div class="mi-name-wrap"><span class="mi-name">Tvorognyk</span></div>
           <span class="mi-leader"></span>
-          <span class="mi-price">40.000 so'm</span>
+          <span class="mi-price">—</span>
         </div>
         <div class="menu-item">
-          <div class="mi-thumb"><img src="Medavik oronjniboy.webp" alt="Medovik yong'oqli deserti rasmi" loading="lazy"></div>
+          <div class="mi-thumb"><img src="img/Medavik oronjniboy.webp" alt="Medovik yong'oqli deserti rasmi" loading="lazy"></div>
           <div class="mi-name-wrap"><span class="mi-name">Medovik yong'oqli</span></div>
           <span class="mi-leader"></span>
-          <span class="mi-price">35.000 so'm</span>
+          <span class="mi-price">—</span>
         </div>
         <div class="menu-item">
-          <div class="mi-thumb"><img src="trufel.webp" alt="Truffel deserti rasmi" loading="lazy"></div>
+          <div class="mi-thumb"><img src="img/trufel.webp" alt="Truffel deserti rasmi" loading="lazy"></div>
           <div class="mi-name-wrap"><span class="mi-name">Truffel</span></div>
           <span class="mi-leader"></span>
-          <span class="mi-price">50.000 so'm</span>
+          <span class="mi-price">—</span>
         </div>
         <div class="menu-item">
-          <div class="mi-thumb"><img src="ok medavik.webp" alt="Ok medovik deserti rasmi" loading="lazy"></div>
+          <div class="mi-thumb"><img src="img/ok medavik.webp" alt="Ok medovik deserti rasmi" loading="lazy"></div>
           <div class="mi-name-wrap"><span class="mi-name">Ok medovik</span></div>
           <span class="mi-leader"></span>
-          <span class="mi-price">35.000 so'm</span>
+          <span class="mi-price">—</span>
         </div>
         <div class="menu-item">
-          <div class="mi-thumb"><img src="qora prechuda.webp" alt="Kora priuda deserti rasmi" loading="lazy"></div>
-          <div class="mi-name-wrap"><span class="mi-name">Kora prichuda</span></div>
+          <div class="mi-thumb"><img src="img/qora prechuda.webp" alt="Kora priuda deserti rasmi" loading="lazy"></div>
+          <div class="mi-name-wrap"><span class="mi-name">Kora priuda</span></div>
           <span class="mi-leader"></span>
-          <span class="mi-price">40.000 so'm</span>
+          <span class="mi-price">—</span>
         </div>
         <div class="menu-item">
-          <div class="mi-thumb"><img src="sinikrs pista.webp" alt="Snickers torta pista deserti rasmi" loading="lazy"></div>
-          <div class="mi-name-wrap"><span class="mi-name">Snickers pista</span></div>
+          <div class="mi-thumb"><img src="img/sinikrs pista.webp" alt="Snickers torta pista deserti rasmi" loading="lazy"></div>
+          <div class="mi-name-wrap"><span class="mi-name">Snickers torta pista</span></div>
           <span class="mi-leader"></span>
-          <span class="mi-price">35.000 so'm</span>
+          <span class="mi-price">—</span>
         </div>
         <div class="menu-item">
-          <div class="mi-thumb"><img src="Dollar.webp" alt="Dollar deserti rasmi" loading="lazy"></div>
+          <div class="mi-thumb"><img src="img/Dollar.webp" alt="Dollar deserti rasmi" loading="lazy"></div>
           <div class="mi-name-wrap"><span class="mi-name">Dollar</span></div>
           <span class="mi-leader"></span>
-          <span class="mi-price">50.000 so'm</span>
+          <span class="mi-price">—</span>
         </div>
         <div class="menu-item">
-          <div class="mi-thumb"><img src="Ko'fe chiya.webp" alt="Kofe chiya dumalok deserti rasmi" loading="lazy"></div>
+          <div class="mi-thumb"><img src="img/Ko'fe chiya.webp" alt="Kofe chiya dumalok deserti rasmi" loading="lazy"></div>
           <div class="mi-name-wrap"><span class="mi-name">Kofe chiya dumalok</span></div>
           <span class="mi-leader"></span>
-          <span class="mi-price">35.000 so'm</span>
+          <span class="mi-price">—</span>
         </div>
         <div class="menu-item">
-          <div class="mi-thumb"><img src="mevali perojni kako.webp" alt="Mevalli pirojnoe kakao deserti rasmi" loading="lazy"></div>
+          <div class="mi-thumb"><img src="img/mevali perojni kako.webp" alt="Mevalli pirojnoe kakao deserti rasmi" loading="lazy"></div>
           <div class="mi-name-wrap"><span class="mi-name">Mevalli pirojnoe kakao</span></div>
           <span class="mi-leader"></span>
-          <span class="mi-price">50.000 so'm</span>
+          <span class="mi-price">—</span>
         </div>
         <div class="menu-item">
-          <div class="mi-thumb"><img src="spartak.webp" alt="Spartak deserti rasmi" loading="lazy"></div>
+          <div class="mi-thumb"><img src="img/spartak.webp" alt="Spartak deserti rasmi" loading="lazy"></div>
           <div class="mi-name-wrap"><span class="mi-name">Spartak</span></div>
           <span class="mi-leader"></span>
-          <span class="mi-price">35.000 so'm</span>
+          <span class="mi-price">—</span>
         </div>
         <div class="menu-item">
-          <div class="mi-thumb"><img src="Mevali perojni ok.webp" alt="Mevali pirojnoe ek deserti rasmi" loading="lazy"></div>
-          <div class="mi-name-wrap"><span class="mi-name">Mevali pirojnoe ok</span></div>
+          <div class="mi-thumb"><img src="img/Mevali perojni ok.webp" alt="Mevali pirojnoe ek deserti rasmi" loading="lazy"></div>
+          <div class="mi-name-wrap"><span class="mi-name">Mevali pirojnoe ek</span></div>
           <span class="mi-leader"></span>
-          <span class="mi-price">50.000 so'm</span>
+          <span class="mi-price">—</span>
         </div>
       </div>
 
@@ -3475,7 +3397,7 @@
             d="M7.75 2h8.5A5.75 5.75 0 0 1 22 7.75v8.5A5.75 5.75 0 0 1 16.25 22h-8.5A5.75 5.75 0 0 1 2 16.25v-8.5A5.75 5.75 0 0 1 7.75 2zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5zm9.5 1.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5zM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6z" />
         </svg>
       </a>
-      <a href="https://t.me/+998773146000" target="_blank" rel="noopener noreferrer" aria-label="Telegram"
+      <a href="https://t.me/omad_cafe" target="_blank" rel="noopener noreferrer" aria-label="Telegram"
         title="Telegram: +998 77 314 60 00">
         <svg viewBox="0 0 24 24" aria-hidden="true">
           <path
@@ -3977,8 +3899,6 @@
         }
 
         const snowmanDeco = `<svg viewBox="0 0 50 90" width="50" height="90" style="overflow:visible">
-          <circle cx="25" cy="69" r="15" fill="#ffffff" stroke="#d9e8f6" stroke-width="0.8"/>
-          <circle cx="25" cy="48" r="12" fill="#ffffff" stroke="#d9e8f6" stroke-width="0.8"/>
           <path d="M10 68 L-2 58 M-2 58 L-3 53 M-2 58 L-6 57 M40 68 L52 58 M52 58 L53 53 M52 58 L56 57" stroke="#6b4a2b" stroke-width="2" stroke-linecap="round" fill="none"/>
           <rect x="12" y="56" width="26" height="5" rx="2" fill="#d62839"/>
           <rect x="31" y="58" width="6" height="14" rx="2" fill="#b71c2c"/>
@@ -4177,14 +4097,6 @@
 
       const balls = ['b1', 'b2', 'b3'].map((c, i) => `<div class="xm-ball ${c}">${ballSVG(i)}</div>`).join('');
       emblem.insertAdjacentHTML('beforeend', hat + balls);
-
-      const brandLogoWrap = document.querySelector('.brand-logo-wrap');
-      const originalHat = emblem.querySelector('.santa-hat');
-      if (brandLogoWrap && originalHat) {
-        const smallHat = originalHat.cloneNode(true);
-        smallHat.classList.add('small-logo-hat');
-        brandLogoWrap.appendChild(smallHat);
-      }
     })();
 
     const pagePhotoBg = document.createElement('div');
@@ -4192,6 +4104,59 @@
     document.body.prepend(pagePhotoBg);
   </script>
 <script>document.querySelector(".footer-logo").src=document.querySelector(".emblem img").src;</script>
+<style>
+  /* kg li taomlar: nom chapda, narx va kg o'ngda */
+  @media (max-width:720px){
+    .menu-item:has(.mi-price-actions){grid-template-columns:minmax(0,1fr) auto!important;column-gap:8px!important}
+    .menu-item:has(.mi-price-actions):has(.mi-thumb){grid-template-columns:56px minmax(0,1fr) auto!important}
+    .menu-item:has(.mi-price-actions) .mi-thumb{grid-area:1/1!important}
+    .menu-item:has(.mi-price-actions) .mi-name-wrap{grid-area:auto!important;grid-row:1!important}
+    .menu-item:has(.mi-price-actions) .mi-price-actions{grid-area:auto!important;grid-row:1!important;grid-column:-2/-1!important;justify-content:end;justify-items:end;gap:6px!important;margin-left:0}
+    .menu-item .mi-price-actions .mi-price{font-size:13.5px!important;justify-self:end}
+    .menu-item .mi-price-actions .mi-weight-label,.menu-item .mi-price-actions .mi-kg-calc{min-width:42px!important;padding:5px 4px!important}
+    .menu-item:has(.mi-price-actions) .mi-name{font-size:16px!important}
+  }
+  #tg-oyna{margin:auto;border:1px solid #cda44d;border-radius:16px;background:#14100b;color:#f3e9d2;padding:20px;width:min(300px,86vw);text-align:center;font-family:'Jost',sans-serif}
+  @media (max-width:380px){.menu-item:has(.mi-price-actions):has(.mi-thumb){grid-template-columns:48px minmax(0,1fr) auto!important}.menu-item:has(.mi-price-actions) .mi-thumb{width:48px!important;height:48px!important;min-width:48px!important;min-height:48px!important}.menu-item:has(.mi-price-actions) .mi-name{font-size:15px!important}}
+  #tg-oyna::backdrop{background:rgba(0,0,0,.65)}
+  #tg-oyna a,#tg-oyna button{display:block;box-sizing:border-box;width:100%;margin-top:12px;padding:13px;border-radius:10px;border:1px solid #cda44d;color:#f0cd7a;background:none;text-decoration:none;font:600 15px 'Jost',sans-serif;cursor:pointer}
+  #tg-oyna button{border:0;color:#cbbf9f;margin-top:8px}
+</style>
+<dialog id="tg-oyna" aria-label="Telegram">
+  <strong>Telegram</strong>
+  <a href="https://t.me/omad_cafe" target="_blank" rel="noopener noreferrer">OMAD CAFE taomlar guruhi</a>
+  <a href="https://t.me/+998773146000" target="_blank" rel="noopener noreferrer">OMAD CAFE shaxsiy</a>
+  <form method="dialog"><button>Yopish</button></form>
+</dialog>
+<script>
+(function(){
+  var d=document.getElementById('tg-oyna'),t=document.querySelector('footer a[aria-label="Telegram"]');
+  t.title='Telegram';
+  t.addEventListener('click',function(e){if(d.showModal){e.preventDefault();d.showModal();}});
+  d.addEventListener('click',function(e){if(e.target===d||e.target.tagName==='A')d.close();});
+})();
+</script>
+<style>.menu-item .mi-thumb ~ .mi-name-wrap{padding-left:7px!important}</style>
+<style>@media (max-width:380px){.menu-item:has(.mi-thumb):not(.mi-order-item){grid-template-columns:44px minmax(0,1fr) auto!important;column-gap:6px!important}.menu-item:not(.mi-order-item) .mi-thumb{width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important}.menu-item:not(.mi-order-item) .mi-name{font-size:14.5px!important}}</style>
+<style>
+  .menu-item .mi-thumb ~ .mi-name-wrap{padding-left:8px}
+  .brand-logo-wrap{position:relative;overflow:visible!important}
+  .footer-logo-wrap{position:relative;display:block;width:96px;margin:36px auto 8px}
+  .footer-logo-wrap .footer-logo{margin:0}
+</style>
+<script>
+(function(){
+  var hat=document.querySelector('.emblem .santa-hat'); if(!hat) return;
+  var f=document.querySelector('.footer-logo'),w=document.createElement('span');
+  w.className='footer-logo-wrap'; f.before(w); w.appendChild(f);
+  [document.querySelector('.brand-logo-wrap'),w].forEach(function(el){
+    if(!el||el.querySelector('.santa-hat'))return;
+    var c=hat.cloneNode(true),i=c.querySelector('img');
+    i.style.cssText='width:100%;height:auto;display:block;border-radius:0;box-shadow:none';
+    el.appendChild(c);
+  });
+})();
+</script>
 </body>
 
 </html>
